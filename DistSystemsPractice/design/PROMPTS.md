@@ -1,11 +1,11 @@
 # System Design Prompts
 
-These are **invented scenarios set in Tesla's problem domain** — fleet
-telemetry, energy, charging, manufacturing, OTA. They are not descriptions of
-Tesla's real internal architecture, and you should not claim otherwise in an
-interview. Their value is that they exercise exactly the muscles those teams
-care about: enormous write volume, intermittently connected devices, physical
-consequences for getting it wrong, and safety-critical rollouts.
+These are invented scenarios in the connected hardware domain, covering fleet
+telemetry, energy and charging, manufacturing, and over the air updates. They
+are not descriptions of any company's real architecture. Their value is that
+they exercise a specific set of muscles: enormous write volume, intermittently
+connected devices, physical consequences for getting it wrong, and safety
+critical rollouts.
 
 **How to use one:** set a 45-minute timer, work it standing at a whiteboard or
 on paper, talking out loud, ideally recorded. *Then* read the "what a strong
